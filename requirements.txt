@@ -1,0 +1,21 @@
+# Core Deep RL Requirements
+torch>=2.0.0
+
+# FinRL and Environment Dependencies
+FinRL
+gymnasium
+stable-baselines3>=1.8.0
+ray[rllib]>=2.0.0
+
+# Data & Finance Libraries
+numpy>=1.21.0
+pandas>=1.5.0
+yfinance>=0.2.0
+
+# Plotting & Visualization
+matplotlib>=3.5.0
+seaborn>=0.12.0
+
+# Additional Utils
+scikit-learn>=1.1.0
+tqdm>=4.64.0
