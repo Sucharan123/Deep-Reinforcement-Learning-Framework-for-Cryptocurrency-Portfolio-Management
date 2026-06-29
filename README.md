@@ -6,7 +6,7 @@ Margin Trader Crypto is a reinforcement learning–based trading framework desig
 
 Unlike traditional trading algorithms, the system uses Deep Reinforcement Learning (DRL) to learn adaptive strategies that balance profit maximization and risk management in highly volatile cryptocurrency markets. The framework is trained and evaluated using historical data from the top five cryptocurrencies to simulate real-world trading scenarios.
 
-Key Features
+Key Features: 
 
 Deep Reinforcement Learning based trading strategy
 
