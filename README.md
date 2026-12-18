@@ -62,3 +62,10 @@ Transformer-based market prediction models
 
 License
 This project is intended for research and educational purposes.
+## Project Contributions
+
+This repository contains our group project on Deep Reinforcement Learning
+for Cryptocurrency Portfolio Management.
+
+My contributions include model development, experimentation,
+performance evaluation, and project documentation.
